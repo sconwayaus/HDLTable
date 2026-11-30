@@ -14,7 +14,7 @@ or use **Edit Table** above an existing table block.
 - [User manual](docs/user-manual.md)
 - [Example tables](examples/example.sv)
 - [Report an issue](https://github.com/sconwayaus/HDLTable/issues)
-- [End User License Agreement](LICENSE)
+- [End User License Agreement](LICENSE.md)
 
 This repository distributes proprietary compiled builds and end-user documentation.
 The source repository is private. Marketplace publication is not yet available.
