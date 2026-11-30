@@ -56,8 +56,7 @@ Line-comment blocks use `@hdltable-begin` and `@hdltable-end` after the comment 
 and one space; drawing rows use the token and two spaces. Plain text uses bare
 markers and rows. Markdown uses the opening `hdltable` fence and closing
 fence as delimiters, with bare rows between them; no additional markers are needed.
-Notes, merges, references, and border styles work in every container. See the
-[Unicode grammar](specifications/unicode-grammar-design.md#file-type-containers) for exact prefixes.
+Notes, merges, references, and border styles work in every container. See the [example tables](../examples/example.sv) for supported prefixes.
 
 ## Create or open a table
 
