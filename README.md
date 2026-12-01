@@ -4,7 +4,7 @@ Create and edit Unicode tables in source comments, Markdown and plain text using
 a spreadsheet beside your source. Resize cells, merge them, add notes, style
 borders, sort data and fill sequences.
 
-![Table editor beside source](docs/images/editor.png)
+![Insert registers, fill offsets, merge cells and format a Unicode table beside its synchronized SystemVerilog source.](docs/images/overview.gif)
 
 Download the `.vsix` from [GitHub Releases](https://github.com/sconwayaus/HDLTable/releases)
 and run **Extensions: Install from VSIX...** in VS Code 1.85 or newer.
