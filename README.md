@@ -16,7 +16,11 @@ or use **Edit Table** above an existing table block.
 - [Report an issue](https://github.com/sconwayaus/HDLTable/issues)
 - [End User License Agreement](LICENSE.md)
 
-This repository distributes proprietary compiled builds and end-user documentation.
-The source repository is private. Marketplace publication is not yet available.
+## Support and licence
 
-Copyright (c) 2026 Steven Conway. All rights reserved.
+Report problems through [GitHub Issues](https://github.com/sconwayaus/HDLTable/issues).
+Include your VS Code version, operating system, and steps to reproduce the problem.
+
+The public extension is free to use for personal and commercial development under
+the [EULA](https://github.com/sconwayaus/HDLTable/blob/main/LICENSE.md).
+Third-party dependencies retain their own licences.
